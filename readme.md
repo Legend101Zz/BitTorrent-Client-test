@@ -56,3 +56,8 @@ YOU (Server)
 │
 └──► 100 Friends Downloading
     ► Bandwidth Overload! 💥
+
+## Development log
+
+### 2025-12-30
+- Guard the tracker handshake so the same input no longer produces two different results.
