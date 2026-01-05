@@ -71,3 +71,8 @@ YOU (Server)
 - Land the tracker handshake so the two paths can no longer disagree.
 - Extend the bencode reader so the same input no longer produces two different results.
 - Extend the piece assembler so the cost is paid once instead of once per page.
+
+### 2026-01-05
+- Trace the bencode reader so the slow path is only taken when it is needed.
+- Validate the piece assembler so the retry stops at the first success.
+- Harden the tracker handshake so a truncated input is rejected rather than silently accepted.
