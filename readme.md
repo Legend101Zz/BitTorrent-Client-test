@@ -76,3 +76,7 @@ YOU (Server)
 - Trace the bencode reader so the slow path is only taken when it is needed.
 - Validate the piece assembler so the retry stops at the first success.
 - Harden the tracker handshake so a truncated input is rejected rather than silently accepted.
+
+### 2026-01-09
+- Audit the tracker handshake so a stale cache cannot outlive its source.
+- Hoist the piece assembler so the ordering holds across runs.
