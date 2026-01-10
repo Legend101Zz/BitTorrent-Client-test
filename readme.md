@@ -80,3 +80,6 @@ YOU (Server)
 ### 2026-01-09
 - Audit the tracker handshake so a stale cache cannot outlive its source.
 - Hoist the piece assembler so the ordering holds across runs.
+
+### 2026-01-10
+- Refactor the bencode reader so the cost is paid once instead of once per page.
