@@ -83,3 +83,6 @@ YOU (Server)
 
 ### 2026-01-10
 - Refactor the bencode reader so the cost is paid once instead of once per page.
+
+### 2026-02-28
+- Audit the bencode reader so the message is written once and read by everyone.
