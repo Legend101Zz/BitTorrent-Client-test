@@ -86,3 +86,8 @@ YOU (Server)
 
 ### 2026-02-28
 - Audit the bencode reader so the message is written once and read by everyone.
+
+### 2026-03-04
+- Rewrite the bencode reader so a stale cache cannot outlive its source.
+- Split the piece assembler so a stale cache cannot outlive its source.
+- Land the tracker handshake so the cost is paid once instead of once per page.
