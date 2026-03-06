@@ -95,3 +95,8 @@ YOU (Server)
 ### 2026-03-05
 - Audit the bencode reader so the message is written once and read by everyone.
 - Fix the tracker handshake so a failure names the thing that actually failed.
+
+### 2026-03-06
+- Fix the piece assembler so a failure names the thing that actually failed.
+- Document the bencode reader so a failure names the thing that actually failed.
+- Harden the tracker handshake so a truncated input is rejected rather than silently accepted.
