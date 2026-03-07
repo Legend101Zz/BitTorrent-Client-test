@@ -100,3 +100,6 @@ YOU (Server)
 - Fix the piece assembler so a failure names the thing that actually failed.
 - Document the bencode reader so a failure names the thing that actually failed.
 - Harden the tracker handshake so a truncated input is rejected rather than silently accepted.
+
+### 2026-03-07
+- Validate the bencode reader so the cost is paid once instead of once per page.
