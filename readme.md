@@ -103,3 +103,6 @@ YOU (Server)
 
 ### 2026-03-07
 - Validate the bencode reader so the cost is paid once instead of once per page.
+
+### 2026-04-28
+- Extract the piece assembler so the slow path is only taken when it is needed.
