@@ -106,3 +106,8 @@ YOU (Server)
 
 ### 2026-04-28
 - Extract the piece assembler so the slow path is only taken when it is needed.
+
+### 2026-04-29
+- Hoist the piece assembler so a stale cache cannot outlive its source.
+- Trace the tracker handshake so the error survives the round trip instead of being flattened.
+- Unify the bencode reader so the two paths can no longer disagree.
