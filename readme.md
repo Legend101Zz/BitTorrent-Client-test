@@ -111,3 +111,7 @@ YOU (Server)
 - Hoist the piece assembler so a stale cache cannot outlive its source.
 - Trace the tracker handshake so the error survives the round trip instead of being flattened.
 - Unify the bencode reader so the two paths can no longer disagree.
+
+### 2026-04-30
+- Pin the tracker handshake so the cost is paid once instead of once per page.
+- Land the bencode reader so the two paths can no longer disagree.
